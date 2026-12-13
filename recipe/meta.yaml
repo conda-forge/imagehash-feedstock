@@ -1,5 +1,5 @@
 {% set name = "imagehash" %}
-{% set version = "4.3.2" %}
+{% set version = "5.0.3" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/ImageHash-{{ version }}.tar.gz
-  sha256: e54a79805afb82a34acde4746a16540503a9636fd1ffb31d8e099b29bbbf8156
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name }}-{{ version }}.tar.gz
+  sha256: 17d2755c25dea836daeb66f55da6e736a2ea32bd4b9f001dfb7a655a6e8c15d7
 
 build:
   number: 0
